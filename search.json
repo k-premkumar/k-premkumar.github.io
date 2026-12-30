@@ -1,0 +1,352 @@
+[
+  {
+    "objectID": "technical_writing.html",
+    "href": "technical_writing.html",
+    "title": "Technical writing",
+    "section": "",
+    "text": "The Elements of Style, William Strunk, Jr.\nHow to Write a Dissertation, Purdue University"
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks",
+    "section": "",
+    "text": "Jul 2015Resource Allocation in Wireless NetworksIndian Academy of Sciences Lecture, Kottayam\nJul 2015Introduction to Wireless NetworksIndian Academy of Sciences Lecture, Kottayam\n2014Research in NetworksICECC, Chennai\nSep 2011Utility Optimal Coding: Binary Symmetric Channels; Packet Erasure ChannelsTwo talks, Allerton Conference, Monticello, IL, USA\nOct 2009Distributed Detection and Localization of Events in Wireless Sensor NetworksAllerton Conference, Monticello, IL, USA\nApr 2008Optimal Sleep–Wake Scheduling in Wireless Sensor NetworksIEEE INFOCOM, Arizona, USA\nJun 2006Optimum Association of Mobile Devices with WLAN and 3GIEEE ICC, Istanbul, Turkey\nJan 2002LLC and TCP Performance of GPRSNCC, IIT Bombay"
+  },
+  {
+    "objectID": "service.html",
+    "href": "service.html",
+    "title": "Professional service",
+    "section": "",
+    "text": "Head, Department of Electronics and Communication Engineering, IIITDM Kancheepuram."
+  },
+  {
+    "objectID": "service.html#administration",
+    "href": "service.html#administration",
+    "title": "Professional service",
+    "section": "",
+    "text": "Head, Department of Electronics and Communication Engineering, IIITDM Kancheepuram."
+  },
+  {
+    "objectID": "service.html#reviewer-for-journals",
+    "href": "service.html#reviewer-for-journals",
+    "title": "Professional service",
+    "section": "Reviewer for journals",
+    "text": "Reviewer for journals\n\nACM Transactions on Sensor Networks\nIEEE/ACM Transactions on Networking\nIEEE Transactions on Information Theory\nIEEE Transactions on Signal Processing\nIEEE Transactions on Vehicular Technology\nIEEE Transactions on Wireless Communications"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Information grows old while it waits. This work finds which node should transmit, and when, so that a receiver’s knowledge stays fresh: over fading channels, with retransmissions, and across several hops.\n\nAge optimal scheduling for a linear multiflow network, 2025\nDistributed algorithms for age optimal scheduling in multi-hop networks, 2025\nAge optimal scheduling for a network with relay, 2025\nMinimum age scheduling with delayed CSIT and energy constraints, 2022"
+  },
+  {
+    "objectID": "research.html#age-of-information",
+    "href": "research.html#age-of-information",
+    "title": "Research",
+    "section": "",
+    "text": "Information grows old while it waits. This work finds which node should transmit, and when, so that a receiver’s knowledge stays fresh: over fading channels, with retransmissions, and across several hops.\n\nAge optimal scheduling for a linear multiflow network, 2025\nDistributed algorithms for age optimal scheduling in multi-hop networks, 2025\nAge optimal scheduling for a network with relay, 2025\nMinimum age scheduling with delayed CSIT and energy constraints, 2022"
+  },
+  {
+    "objectID": "research.html#restless-bandits-and-constrained-decisions",
+    "href": "research.html#restless-bandits-and-constrained-decisions",
+    "title": "Research",
+    "section": "Restless bandits and constrained decisions",
+    "text": "Restless bandits and constrained decisions\nMany scheduling problems share one structure: several processes evolve whether or not they are served, and only a few can be served at a time. Restless multi-armed bandits, Whittle index policies and constrained Markov decision processes turn that structure into policies.\n\nTimely-throughput optimal scheduling for Chase combining HARQ, 2022\nOptimal downlink scheduling and power allocation with reconfiguration delay, 2020\nPacket scheduling in multihop networks with delay constraints, 2019\nEnergy optimal packet scheduling with delay constraints, 2018"
+  },
+  {
+    "objectID": "research.html#semantic-and-goal-oriented-communication",
+    "href": "research.html#semantic-and-goal-oriented-communication",
+    "title": "Research",
+    "section": "Semantic and goal-oriented communication",
+    "text": "Semantic and goal-oriented communication\nA current direction: judging a message by its use to the receiver, and not only by whether its bits arrive."
+  },
+  {
+    "objectID": "research.html#dynamic-spectrum-access",
+    "href": "research.html#dynamic-spectrum-access",
+    "title": "Research",
+    "section": "Dynamic spectrum access",
+    "text": "Dynamic spectrum access\nWhich channels should a cognitive radio sense, in what order, and when should it switch?\n\nEnergy-efficient opportunistic spectrum access in multichannel networks, 2023\nThroughput optimal opportunistic channel switching, 2021\nEnergy-throughput tradeoff with optimal sensing order, 2020\nDistributed detection with unknown primary user’s traffic, 2019"
+  },
+  {
+    "objectID": "research.html#event-detection-in-sensor-networks",
+    "href": "research.html#event-detection-in-sensor-networks",
+    "title": "Research",
+    "section": "Event detection in sensor networks",
+    "text": "Event detection in sensor networks\nSensors sleep, share a radio channel and see only noisy measurements, yet an intrusion must be detected with little delay and few false alarms. This was the subject of my PhD thesis.\n\nDelay optimal event detection on ad hoc wireless sensor networks, 2012\nBayesian quickest transient change detection, 2010\nOptimal sleep–wake scheduling for quickest intrusion detection, 2008"
+  },
+  {
+    "objectID": "research.html#coding-power-and-fairness",
+    "href": "research.html#coding-power-and-fairness",
+    "title": "Research",
+    "section": "Coding, power and fairness",
+    "text": "Coding, power and fairness\n\nProportional fair coding for wireless mesh networks, 2015\nExponential diversity achieving power allocation for fading channels, 2008"
+  },
+  {
+    "objectID": "research.html#interference-detection-and-smart-manufacturing",
+    "href": "research.html#interference-detection-and-smart-manufacturing",
+    "title": "Research",
+    "section": "Interference detection and smart manufacturing",
+    "text": "Interference detection and smart manufacturing\nTwo sponsored projects led to antennas that detect intentional electromagnetic interference (IEMI), and to machine vision for manufacturing.\n\nTop-loaded circular patch log-periodic antenna for IEMI sensing, 2025\nMiniature planar log periodic dipole array antenna for IEMI detection, 2024\nMachine vision and machine learning in drilling operations, 2025\nIdentification of materials in the context of Industry 4.0, 2020"
+  },
+  {
+    "objectID": "research.html#on-doing-research",
+    "href": "research.html#on-doing-research",
+    "title": "Research",
+    "section": "On doing research",
+    "text": "On doing research\nThree pieces I recommend to every research student:\n\nYou and Your Research, Richard Hamming\nSo long, and thanks for the Ph.D.!, Ronald T. Azuma\nGuides to surviving Computer Science graduate school, Ronald T. Azuma"
+  },
+  {
+    "objectID": "numerical_tools.html",
+    "href": "numerical_tools.html",
+    "title": "Numerical packages for engineering computations",
+    "section": "",
+    "text": "Sage\nGSL, the GNU Scientific Library\nLAPACK\nns-3\nGloMoSim"
+  },
+  {
+    "objectID": "numerical_tools.html#open-source-software",
+    "href": "numerical_tools.html#open-source-software",
+    "title": "Numerical packages for engineering computations",
+    "section": "",
+    "text": "Sage\nGSL, the GNU Scientific Library\nLAPACK\nns-3\nGloMoSim"
+  },
+  {
+    "objectID": "numerical_tools.html#licensed-software",
+    "href": "numerical_tools.html#licensed-software",
+    "title": "Numerical packages for engineering computations",
+    "section": "Licensed software",
+    "text": "Licensed software\n\nMathematica\nMATLAB\nOPNET"
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "K. Premkumar",
+    "section": "Research",
+    "text": "Research\n\nAge of InformationAge-optimal scheduling, HARQ, and multi-hop wireless networks.\nRestless bandits and constrained decisionsWhittle index policies and constrained Markov decision processes.\nSemantic and goal-oriented communicationSending what matters to the receiver, when it matters.\nDynamic spectrum accessSensing, access and channel switching in cognitive radio networks.\nEvent detection in sensor networksQuickest detection under sleep, delay and energy constraints.\nInterference and smart manufacturingAntennas that sense intentional interference, and machine vision for Industry 4.0."
+  },
+  {
+    "objectID": "index.html#selected-papers",
+    "href": "index.html#selected-papers",
+    "title": "K. Premkumar",
+    "section": "Selected papers",
+    "text": "Selected papers\n\n\n\nAge Optimal Scheduling for a Linear Multiflow Network with Transmission Constraints\nIEEE Region 10 Conference (TENCON), 2025\n\nTimely-Throughput Optimal Scheduling with Delayed CSIT for Chase Combining HARQ\nIEEE Transactions on Vehicular Technology, 2022\n\nMinimum Age Scheduling in Fading Channels with Delayed CSIT and Energy Constraints\nIEEE Wireless Communications Letters, 2022\n\nIdentification and Classification of Materials Using Machine Vision and Machine Learning in the Context of Industry 4.0\nJournal of Intelligent Manufacturing, 2020\n\nExponential Diversity Achieving Spatio–Temporal Power Allocation Scheme for Fading Channels\nIEEE Transactions on Information Theory, 2008\n\nOptimal Sleep–Wake Scheduling for Quickest Intrusion Detection Using Wireless Sensor Networks\nIEEE Conference on Computer Communications (INFOCOM), 2008\n\n\nNo matching items\n\n\nAll publications"
+  },
+  {
+    "objectID": "index.html#now",
+    "href": "index.html#now",
+    "title": "K. Premkumar",
+    "section": "Now",
+    "text": "Now\n\n\nEC3004 Digital Communication\nB.Tech 6th semester, January to May 2027.\nCourse page   Tutorials and simulations\n\n\nUnder revision\n“Age-Optimal HARQ Scheduling in Markov Fading Channels With a Capacity-2 Buffer,” with T. M. Treesa, IEEE Networking Letters."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "E-mail\nkpk at iiitdm dot ac dot in\npremkumar.karumbu at gmail dot com\n\nTelephone044 2747 6363 (direct)044 2747 6300 (institute)\nOfficeRoom 310B, third floor, Laboratory Complex\nProfilesGoogle ScholarIEEE Xplore\nPostDr. K. PremkumarAssociate Professor and HeadDepartment of Electronics and Communication EngineeringIndian Institute of Information Technology, Design and Manufacturing (IIITDM), KancheepuramOff Vandalur-Kelambakkam Road, KandigaiChennai 600 127, Tamil Nadu, India"
+  },
+  {
+    "objectID": "awards.html",
+    "href": "awards.html",
+    "title": "Awards and honours",
+    "section": "",
+    "text": "2009DST Young Scientist Travel Grant, Allerton Conference, USA\n2009CSIR Travel Grant, Allerton Conference, USA\n2008IEEE Student Travel Grant, IEEE INFOCOM, USA\n2008Microsoft Research Student Travel Grant, IEEE INFOCOM, USA\n2005 – 2010IISc fellowship for the PhD\n2003Bravo Award for Best Performance, Motorola India Electronics (P) Ltd.\n1999 – 2001IISc fellowship for the M.Sc. (Engineering)\n1997Gold Medal, first rank in B.E. (ECE), Alagappa Chettiar College of Engineering and Technology\n1997Seventh rank in B.E. (ECE), Madurai Kamaraj University\n1991Meritorious Candidate, SSLC Examination (state rank)"
+  },
+  {
+    "objectID": "bio.html",
+    "href": "bio.html",
+    "title": "Biography",
+    "section": "",
+    "text": "I work on the optimisation and control of wireless networks: how to schedule, code, and sense so that information arrives fresh, on time, and at low energy. My tools are Markov decision processes, restless bandits, and stochastic optimisation. I have held academic positions for over 14 years, after a PhD at the Indian Institute of Science, postdoctoral research at the Hamilton Institute in Ireland, and nearly four years in industry.\nCurriculum vitae (PDF)"
+  },
+  {
+    "objectID": "bio.html#academic-and-research-appointments",
+    "href": "bio.html#academic-and-research-appointments",
+    "title": "Biography",
+    "section": "Academic and research appointments",
+    "text": "Academic and research appointments\n\nAug 2023 – presentAssociate Professor, Electronics and Communication Engineering, IIITDM Kancheepuram, Chennai. Head of the Department.\nJul 2014 – Jul 2023Assistant Professor, IIITDM Kancheepuram, Chennai\nJun 2012 – Jun 2014Associate Professor, Department of Information Technology, SSN College of Engineering, Chennai\nNov 2010 – Jun 2012Research Fellow, Hamilton Institute, National University of Ireland Maynooth\nSep 2003 – Jan 2005Project Associate, Indian Institute of Science, Bangalore"
+  },
+  {
+    "objectID": "bio.html#education",
+    "href": "bio.html#education",
+    "title": "Biography",
+    "section": "Education",
+    "text": "Education\n\n2005 – 2011PhD, Electrical Communication Engineering, Indian Institute of Science, BangaloreThesis: Optimum Event Detection in Wireless Sensor NetworksAdvisor: Prof. Anurag Kumar\n1999 – 2002M.Sc. (Engineering), Electrical Communication Engineering, Indian Institute of Science, BangaloreThesis: Performance Analysis of General Packet Radio Service Protocol StackAdvisor: Prof. A. Chockalingam\n1993 – 1997B.E., Electronics and Communication Engineering, Alagappa Chettiar College of Engineering and Technology, Karaikudi (affiliated to Madurai Kamaraj University)Gold Medal for first rank in the department"
+  },
+  {
+    "objectID": "bio.html#industry",
+    "href": "bio.html#industry",
+    "title": "Biography",
+    "section": "Industry",
+    "text": "Industry\n\nJan 2005 – Jul 2005Systems Analyst, Applied Research Group, Satyam Computer Services Ltd., Bangalore\nAug 2001 – Sep 2003Software Engineer, Motorola India Electronics (P) Ltd., Bangalore\nAug 1997 – Dec 1998Software Engineer, Infosys Technologies Ltd., Chennai"
+  },
+  {
+    "objectID": "figures_plots.html",
+    "href": "figures_plots.html",
+    "title": "Figures and plots",
+    "section": "",
+    "text": "Figures play an important role in illustrating and understanding concepts and systems, so use good software to draw them. I recommend Inkscape, which produces scalable vector graphics."
+  },
+  {
+    "objectID": "figures_plots.html#figures",
+    "href": "figures_plots.html#figures",
+    "title": "Figures and plots",
+    "section": "",
+    "text": "Figures play an important role in illustrating and understanding concepts and systems, so use good software to draw them. I recommend Inkscape, which produces scalable vector graphics."
+  },
+  {
+    "objectID": "figures_plots.html#plots",
+    "href": "figures_plots.html#plots",
+    "title": "Figures and plots",
+    "section": "Plots",
+    "text": "Plots\nEngineering results need to be plotted for performance analysis and design. If you are an open source enthusiast, I recommend PGFPlots (or PGF/TikZ) and gnuplot, for which here is an example script. Otherwise, use MATLAB.\n\n\n\n\n\n\nImportantSave every figure in three formats\n\n\n\nGenerate figures and plots as .eps, .pdf and .jpg. You will need .eps and .pdf for LaTeX documents and .jpg for PowerPoint presentations.\n\n\nTo convert images from one format to another, use software such as GIMP or Inkscape."
+  },
+  {
+    "objectID": "latex.html",
+    "href": "latex.html",
+    "title": "LaTeX for documents and presentations",
+    "section": "",
+    "text": "LaTeX is a package for professional and scientific documentation. It produces documents in PDF format. Many LaTeX distributions are available, for example TeX Live and MiKTeX. I recommend TeX Live for all systems: Linux, macOS and Windows.\nIt is advisable to start from a predefined template (also called a style file), a .cls or .sty file that provides the layout of the document. IEEE, for example, provides templates for its journals and conferences. You can modify the bare_jrnl.tex or bare_conf.tex file to make your document."
+  },
+  {
+    "objectID": "latex.html#preparing-a-document",
+    "href": "latex.html#preparing-a-document",
+    "title": "LaTeX for documents and presentations",
+    "section": "Preparing a document",
+    "text": "Preparing a document\n\nCreate file_name.tex in a text editor.\nRun pdflatex file_name. This step is called compiling the tex file. It produces file_name.pdf.\n\n\n\n\n\n\n\nImportantAfter every compilation\n\n\n\nMake sure that there are no important warnings in the .log file. Some warnings are serious: they alter the look, or even the sense, of the document.\n\n\nWith cross-references (figures, plots, tables), do step 2 twice.\nWith a separate .bib file, do step 2 twice, then run BibTeX, then do step 2 twice again:\npdflatex file_name\npdflatex file_name\nbibtex file_name\npdflatex file_name\npdflatex file_name\nAn integrated development environment (IDE) helps in preparing .tex and .bib files and in compiling. I recommend Texmaker."
+  },
+  {
+    "objectID": "latex.html#beamer",
+    "href": "latex.html#beamer",
+    "title": "LaTeX for documents and presentations",
+    "section": "Beamer",
+    "text": "Beamer\nUse Beamer for beautiful presentations in LaTeX."
+  },
+  {
+    "objectID": "latex.html#resources",
+    "href": "latex.html#resources",
+    "title": "LaTeX for documents and presentations",
+    "section": "Resources",
+    "text": "Resources\n\nThe Not So Short Introduction to LaTeX 2ε\nThe Comprehensive LaTeX Symbol List\nShort Math Guide for LaTeX"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Search\n\nAll topicsScheduling and ageCognitive radioDetection in sensor networksCoding, power and protocolsInterference detectionSmart manufacturing\n† PhD student whom I guide, guided, or co-guided. Impact factors and quartiles are the 2025 values of the Journal Citation Reports, released in June 2026. Citations are from Google Scholar unless marked."
+  },
+  {
+    "objectID": "publications.html#under-revision",
+    "href": "publications.html#under-revision",
+    "title": "Publications",
+    "section": "Under revision",
+    "text": "Under revision\n\n\n\n\nR1\n\nAge-Optimal HARQ Scheduling in Markov Fading Channels With a Capacity-2 Buffer\nT. M. Treesa† and K. Premkumar\nIEEE Networking Letters, under revision, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#journal-papers",
+    "href": "publications.html#journal-papers",
+    "title": "Publications",
+    "section": "Journal papers",
+    "text": "Journal papers\n\n\n\n\nJ15\n\nEvaluation of Machine Learning Algorithms for Robustness in the Classification of Flat Surfaced Materials for Varied Roughness During Machining\nP. Durga Prasad†, S. Muthuswamy, and K. Premkumar\nProceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture, vol. 240, no. 6–7, pp. 965–990, May 2026\n\nDOISCIE · impact factor 2.1, Q3\n\n\n\n\nJ14\n\nMaterial Detection and Tuning of Machining Parameters Using Machine Vision and Machine Learning in Drilling Operations\nP. Durga Prasad†, S. Muthuswamy, and K. Premkumar\nJournal of Mechanical Science and Technology, vol. 39, no. 11, pp. 7023–7037, Nov 2025\n\nDOISCIE · impact factor 2.2, Q3\n\n\n\n\nJ13\n\nTop-Loaded Circular Patch Log-Periodic Antenna for IEMI Sensing\nA. K. Mondal†, S. R. Thummaluru, K. Premkumar, P. Prasanna Kumar, and M. V. Kartikeyan\nIEEE Letters on Electromagnetic Compatibility Practice and Applications, vol. 7, no. 3, pp. 68–72, Sep 2025\n\nDOIESCI · impact factor 1.4, Q4\n\n\n\n\nJ12\n\nRing Resonator Loaded Log-Periodic Antenna for IEMI Detection Application\nA. K. Mondal†, S. R. Thummaluru, K. Premkumar, P. Prasanna Kumar, P. Saxena, and M. V. Kartikeyan\nIEEE Letters on Electromagnetic Compatibility Practice and Applications, vol. 6, no. 4, pp. 155–159, Dec 2024\n\nDOIESCI · impact factor 1.4, Q4\n\n\n\n\nJ11\n\nMiniature Planar Log Periodic Dipole Array Antenna for IEMI Detection Application\nA. K. Mondal†, P. Prasanna Kumar, K. Premkumar, S. R. Thummaluru, and P. Saxena\nIEEE Transactions on Electromagnetic Compatibility, vol. 66, no. 5, pp. 1307–1314, Oct 2024\n\nDOISCIE · impact factor 2.6, Q3Cited by 7 (Crossref)\n\n\n\n\nJ10\n\nEnergy-Efficient Opportunistic Spectrum Access in Multichannel Cognitive Radio Networks\nM. Santhoshkumar† and K. Premkumar\nIEEE Networking Letters, vol. 5, no. 1, pp. 1–5, Mar 2023\n\nDOIESCI · impact factor 3.3, Q2Cited by 19 (Crossref)\n\n\n\n\nJ09\n\nTimely-Throughput Optimal Scheduling with Delayed CSIT for Chase Combining HARQ\nD. J. Muttath†, M. Santhoshkumar†, and K. Premkumar\nIEEE Transactions on Vehicular Technology, vol. 71, no. 11, pp. 12425–12430, Nov 2022\n\nPDFDOISCIE · impact factor 7.5, Q1 · Q1 in the year of publicationCited by 1\n\n\n\n\nJ08\n\nMinimum Age Scheduling in Fading Channels with Delayed CSIT and Energy Constraints\nD. J. Muttath† and K. Premkumar\nIEEE Wireless Communications Letters, vol. 11, no. 9, pp. 1865–1869, Sep 2022\n\nPDFDOISCIE · impact factor 5.1, Q2 · Q1 in the year of publicationCited by 1\n\n\n\n\nJ07\n\nThroughput Optimal Opportunistic Channel Switching in Cognitive Radio Networks\nM. Santhoshkumar†, D. J. Muttath†, and K. Premkumar\nIEEE Wireless Communications Letters, vol. 10, no. 9, pp. 2046–2050, Sep 2021\n\nPDFDOISCIE · impact factor 5.1, Q2 · Q1 in the year of publicationCited by 5\n\n\n\n\nJ06\n\nIdentification and Classification of Materials Using Machine Vision and Machine Learning in the Context of Industry 4.0\nP. Durga Prasad†, S. Muthuswamy, and K. Premkumar\nJournal of Intelligent Manufacturing, vol. 31, no. 5, pp. 1229–1241, Jun 2020\n\nPDFDOISCIE · impact factor 7.7, Q1 · Q1 in the year of publicationCited by 207 (Crossref)\n\n\n\n\nJ05\n\nProportional Fair Coding for Wireless Mesh Networks\nK. Premkumar, X. Chen, and D. J. Leith\nIEEE/ACM Transactions on Networking, vol. 23, no. 1, pp. 269–281, Feb 2015\n\nPDFDOISCIE · impact factor 5.3, Q1Cited by 10\n\n\n\n\nJ04\n\nDelay Optimal Event Detection on Ad Hoc Wireless Sensor Networks\nK. Premkumar, V. K. Prasanthi, and A. Kumar\nACM Transactions on Sensor Networks, vol. 8, no. 2, pp. 12:1–12:35, Mar 2012\n\nPDFDOISCIE · impact factor 4.7, Q2Cited by 15\n\n\n\n\nJ03\n\nWireless Sensor Networks for Human Intruder Detection\nThe SmartDetect Project Team\nJournal of the Indian Institute of Science, vol. 90, no. 3, pp. 347–380, Jul–Sep 2010 (invited; special issue on Advances in Electrical Sciences)\nK. Premkumar is one of the 52 contributors named in the paper.\nPDFJournal pageSCIE · impact factor 2.3, Q2\n\n\n\n\nJ02\n\nExponential Diversity Achieving Spatio–Temporal Power Allocation Scheme for Fading Channels\nV. Sharma, K. Premkumar, and R. N. Swamy\nIEEE Transactions on Information Theory, vol. 54, no. 1, pp. 188–208, Jan 2008\n\nPDFDOISCIE · impact factor 2.6, Q3Cited by 50\n\n\n\n\nJ01\n\nPerformance Analysis of RLC/MAC and LLC Layers in a GPRS Protocol Stack\nK. Premkumar and A. Chockalingam\nIEEE Transactions on Vehicular Technology, vol. 53, no. 5, pp. 1531–1546, Sep 2004\n\nPDFDOISCIE · impact factor 7.5, Q1Cited by 31\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#conference-papers",
+    "href": "publications.html#conference-papers",
+    "title": "Publications",
+    "section": "Conference papers",
+    "text": "Conference papers\n\n\n\n\nC29\n\nAge Optimal Scheduling for a Linear Multiflow Network with Transmission Constraints\nT. M. Treesa† and K. Premkumar\nIEEE Region 10 Conference (TENCON), Kota Kinabalu, Malaysia, pp. 679–683, Oct 2025\n\nDOI\n\n\n\n\nC28\n\nDistributed Algorithms for Age Optimal Scheduling in Multi-Hop Wireless Networks\nRamakrishnan K., T. M. Treesa†, and K. Premkumar\nIEEE Region 10 Conference (TENCON), Kota Kinabalu, Malaysia, pp. 1411–1415, Oct 2025\n\nDOI\n\n\n\n\nC27\n\nReflector-Based Sub-6 GHz Broadband Antenna for IEMI Detection Application\nA. K. Mondal†, S. R. Thummaluru, K. Premkumar, and M. V. Kartikeyan\n5th URSI Asia-Pacific Radio Science Conference (AP-RASC), Sydney, Australia, Aug 2025\n\n\n\n\n\n\nC26\n\nAge Optimal Scheduling for a Network with Relay\nT. M. Treesa† and K. Premkumar\nIEEE Wireless Antenna and Microwave Symposium (WAMS), Chennai, India, pp. 1–5, Jun 2025\n\nDOI\n\n\n\n\nC25\n\nCompact Planar Log-Periodic Antenna for IEMI Detection Application in the Sub-6 GHz Broadband\nA. K. Mondal†, S. R. Thummaluru, and K. Premkumar\nIEEE Wireless Antenna and Microwave Symposium (WAMS), Chennai, India, pp. 1–5, Jun 2025\n\nDOI\n\n\n\n\nC24\n\nCompact Planar Log Periodic Meander Dipole Array Antenna for IEMI Detection Application\nA. K. Mondal†, S. R. Thummaluru, K. Premkumar, P. Prasanna Kumar, and P. Saxena\n4th URSI Atlantic Radio Science Meeting (AT-RASC), Meloneras, Spain, 2024\n\n\n\n\n\n\nC23\n\nIn Situ Material Identification, Machining Monitoring, and Cloud Logging Integrated with AI and Machine Vision\nP. Durga Prasad†, D. Patel, S. Muthuswamy, and K. Premkumar\n5th International Conference on Innovative Trends in Information Technology (ICITIIT), Kottayam, India, pp. 1–6, Mar 2024\n\nDOI\n\n\n\n\nC22\n\nA Planar Log Periodic Dipole Array Antenna for IEMI Detection\nA. K. Mondal†, P. Prasanna Kumar, P. Saxena, and K. Premkumar\nIEEE Microwaves, Antennas, and Propagation Conference (MAPCON), Bangalore, India, pp. 1763–1768, Dec 2022\n\nDOI\n\n\n\n\nC21\n\nModified Planar Log Periodic Dipole Array Antenna for IEMI Detection\nA. K. Mondal†, P. Prasanna Kumar, P. Saxena, and K. Premkumar\n19th IEEE India Council International Conference (INDICON), Kochi, India, pp. 1–6, Nov 2022\n\nDOI\n\n\n\n\nC20\n\nA Miniaturized Interdigital Bandpass Filter for Intentional Electromagnetic Interference Applications\nB. Abirami, P. Saxena, and K. Premkumar\nNational Conference on Communications (NCC), Kanpur, India, pp. 1–5, Jul 2021\n\nPDFDOI\n\n\n\n\nC19\n\nEnergy-Throughput Tradeoff with Optimal Sensing Order in Cognitive Radio Networks\nM. Santhoshkumar† and K. Premkumar\n12th International Conference on Communication Systems & Networks (COMSNETS), Bengaluru, India, pp. 602–605, Jan 2020\n\nDOICited by 8 (Crossref)\n\n\n\n\nC18\n\nOptimal Downlink Scheduling and Power Allocation with Reconfiguration Delay\nG. Muraleedharan, B. S. Vineeth, and K. Premkumar\n12th International Conference on Communication Systems & Networks (COMSNETS), Bengaluru, India, pp. 484–490, Jan 2020\n\nPDFDOI\n\n\n\n\nC17\n\nPacket Scheduling in Multihop Networks with Individual Packet Delay Constraints\nD. J. Muttath† and K. Premkumar\nIEEE Region 10 Conference (TENCON), Kochi, India, pp. 160–165, Oct 2019\n\nPDFDOI\n\n\n\n\nC16\n\nDistributed Detection in Cognitive Radio Networks with Unknown Primary User’s Traffic\nS. Shams, M. Santhoshkumar†, D. J. Muttath†, and K. Premkumar\nIEEE Region 10 Conference (TENCON), Kochi, India, pp. 823–827, Oct 2019\n\nPDFDOI\n\n\n\n\nC15\n\nEnergy Optimal Packet Scheduling with Individual Packet Delay Constraints\nD. J. Muttath†, M. Santhoshkumar†, and K. Premkumar\nIEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), Indore, India, pp. 1–6, Dec 2018\n\nPDFDOI\n\n\n\n\nC14\n\nJoint Distributed Sensing and Channel Access in Cognitive Radio Networks\nM. Santhoshkumar†, D. J. Muttath†, and K. Premkumar\nIEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), Indore, India, pp. 1–6, Dec 2018\n\nPDFDOI\n\n\n\n\nC13\n\nEnergy Efficient Sleep/Wake Scheduling of Stations in Wireless Networks\nS. T. V. Pasca, V. Srividya, and K. Premkumar\nInternational Conference on Communication and Signal Processing (ICCSP), Chennai, India, pp. 382–386, Apr 2013\n\nPDFDOICited by 5\n\n\n\n\nC12\n\nUtility Optimal Coding for Packet Transmission over Wireless Networks – Part II: Networks of Packet Erasure Channels\nK. Premkumar, X. Chen, and D. J. Leith\n49th Annual Allerton Conference on Communication, Control, and Computing, Monticello, IL, USA, pp. 1600–1606, Sep 2011\n\nPDFDOICited by 2\n\n\n\n\nC11\n\nUtility Optimal Coding for Packet Transmission over Wireless Networks – Part I: Networks of Binary Symmetric Channels\nK. Premkumar, X. Chen, and D. J. Leith\n49th Annual Allerton Conference on Communication, Control, and Computing, Monticello, IL, USA, pp. 1592–1599, Sep 2011\n\nPDFDOICited by 6\n\n\n\n\nC10\n\nDelay Optimal Event Detection on Ad Hoc Wireless Sensor Networks\nK. Premkumar, V. K. Prasanthi, and A. Kumar\n48th Annual Allerton Conference on Communication, Control, and Computing, Monticello, IL, USA, pp. 1585–1588, Sep–Oct 2010 (invited)\n\nPDFDOI\n\n\n\n\nC09\n\nBayesian Quickest Transient Change Detection\nK. Premkumar, A. Kumar, and V. Veeravalli\nInternational Workshop in Applied Probability (IWAP), Colmenarejo, Spain, Jul 2010 (invited)\n\nPDFCited by 26\n\n\n\n\nC08\n\nDistributed Detection and Localization of Events in Large Ad Hoc Wireless Sensor Networks\nK. Premkumar, A. Kumar, and J. Kuri\n47th Annual Allerton Conference on Communication, Control, and Computing, Monticello, IL, USA, pp. 178–185, Sep–Oct 2009\n\nPDFDOICited by 20\n\n\n\n\nC07\n\nCUSUM Based Distributed Detection in WSNs\nM. M. Nadgir, K. Premkumar, A. Kumar, and J. Kuri\nManaging Complexity in a Distributed World (MCDES), IISc centenary conference, Bangalore, India, May 2008\n\nPDFCited by 4\n\n\n\n\nC06\n\nOptimal Sleep–Wake Scheduling for Quickest Intrusion Detection Using Wireless Sensor Networks\nK. Premkumar and A. Kumar\nIEEE Conference on Computer Communications (INFOCOM), Arizona, USA, pp. 1400–1408, Apr 2008\n\nPDFDOICited by 94\n\n\n\n\nC05\n\nOptimum Association of Mobile Wireless Devices with a WLAN-3G Access Network\nK. Premkumar and A. Kumar\nIEEE International Conference on Communications (ICC), Istanbul, Turkey, pp. 2002–2008, Jun 2006\n\nPDFDOICited by 30\n\n\n\n\nC04\n\nDiversity Techniques for Interference Mitigation between IEEE 802.11 WLANs and Bluetooth\nK. Premkumar and S. H. Srinivasan\nIEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC), Berlin, Germany, pp. 1468–1472, Sep 2005\n\nPDFDOICited by 10\n\n\n\n\nC03\n\nExponential Diversity Achieving Spatio-Temporal Power Allocation Scheme for MIMO Fading Channels\nK. Premkumar, A. Rangarajan, and V. Sharma\nIEEE International Symposium on Information Theory (ISIT), Chicago, IL, USA, p. 283, 2004\n\nPDFDOICited by 14\n\n\n\n\nC02\n\nPerformance of LLC and TCP on GPRS Uplink with RLC Slot Level Retransmission\nK. Premkumar and A. Chockalingam\nNational Conference on Communications (NCC), IIT Bombay, India, Jan 2002\n\nPDFCited by 1\n\n\n\n\nC01\n\nPerformance Analysis of RLC/MAC Protocol in General Packet Radio Service\nK. Premkumar and A. Chockalingam\nNational Conference on Communications (NCC), IIT Kanpur, India, Jan 2001\n\nPDFCited by 7\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#theses",
+    "href": "publications.html#theses",
+    "title": "Publications",
+    "section": "Theses",
+    "text": "Theses\n\n\n\n\nPhD\n\nOptimum Event Detection in Wireless Sensor Networks\nK. Premkumar\nPhD thesis, Indian Institute of Science, Bangalore. Submitted Nov. 2010, awarded Jun. 2011. Advisor: Prof. Anurag Kumar\n\nPDF\n\n\n\n\nMSc\n\nPerformance Analysis of General Packet Radio Service Protocol Stack\nK. Premkumar\nM.Sc. (Engineering) thesis, Indian Institute of Science, Bangalore. Submitted Aug. 2001, awarded Oct. 2002. Advisor: Prof. A. Chockalingam\n\nPDF\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research_grants.html",
+    "href": "research_grants.html",
+    "title": "Sponsored research",
+    "section": "",
+    "text": "RolePrincipal investigator\nAgencySERB, Core Research Grant\nPeriodFebruary 2020 to December 2023 (46 months)\nAmountINR 81.08 lakh\nCo-investigatorsPrerna Saxena, Saurabh Saxena, P. H. Rao"
+  },
+  {
+    "objectID": "research_grants.html#detection-and-diagnosis-of-intentional-electromagnetic-interference-attack-on-critical-network",
+    "href": "research_grants.html#detection-and-diagnosis-of-intentional-electromagnetic-interference-attack-on-critical-network",
+    "title": "Sponsored research",
+    "section": "",
+    "text": "RolePrincipal investigator\nAgencySERB, Core Research Grant\nPeriodFebruary 2020 to December 2023 (46 months)\nAmountINR 81.08 lakh\nCo-investigatorsPrerna Saxena, Saurabh Saxena, P. H. Rao"
+  },
+  {
+    "objectID": "research_grants.html#performance-evaluation-and-modeling-of-multi-agent-based-smart-manufacturing-integrated-with-swarm-intelligence-and-iot",
+    "href": "research_grants.html#performance-evaluation-and-modeling-of-multi-agent-based-smart-manufacturing-integrated-with-swarm-intelligence-and-iot",
+    "title": "Sponsored research",
+    "section": "Performance Evaluation and Modeling of Multi Agent Based Smart Manufacturing Integrated with Swarm Intelligence and IoT",
+    "text": "Performance Evaluation and Modeling of Multi Agent Based Smart Manufacturing Integrated with Swarm Intelligence and IoT\n\nRoleCo-principal investigator\nAgencyDepartment of Science and Technology (DST), ICPS division\nPeriodJanuary 2019 to March 2022 (38 months)\nAmountINR 35 lakh\nPrincipal investigatorM. Sreekumar"
+  },
+  {
+    "objectID": "students.html",
+    "href": "students.html",
+    "title": "Students",
+    "section": "",
+    "text": "PresentTeena Mary TreesaAge-optimal scheduling in wireless networks"
+  },
+  {
+    "objectID": "students.html#phd-in-progress",
+    "href": "students.html#phd-in-progress",
+    "title": "Students",
+    "section": "",
+    "text": "PresentTeena Mary TreesaAge-optimal scheduling in wireless networks"
+  },
+  {
+    "objectID": "students.html#phd-awarded",
+    "href": "students.html#phd-awarded",
+    "title": "Students",
+    "section": "PhD awarded",
+    "text": "PhD awarded\n\n2025Amiya Kumar Mondal, next position IIT BombayPrincipal advisor; co-advisor S. R. Thummaluru\n2025P. Durga Prasad, next position A.P. state serviceCo-advisor; principal advisor M. Sreekumar\n2023M. Santhoshkumar, next position CEWiTPrincipal advisor\n2023Dony J. Muttath, first at IIT Palakkad, now at CEWiTPrincipal advisor"
+  },
+  {
+    "objectID": "students.html#mdes-me-mtech-and-dual-degree",
+    "href": "students.html#mdes-me-mtech-and-dual-degree",
+    "title": "Students",
+    "section": "MDes, ME, MTech and dual degree",
+    "text": "MDes, ME, MTech and dual degree\n\n\n\n\nYear\nStudent\nTitle\nRoll no.\n\n\n\n\n2022\nGeeta J.\nToA and DoA Estimation for Interference in Ultra Wideband Communication Systems\nCDS20M006\n\n\n2022\nSooraj K.\nDesign of Ultra Wideband Communication Systems with Interference Mitigation\nCDS20M003\n\n\n2021\nAbirami B.\nAnalysis and Design of Source Antenna and Transmit Pulse for generating IEMI Best Project of the year\nCDS19M001\n\n\n2021\nAnusha K.\nUltra Wide Band Attenuators at the Receiver front-end to Mitigate IEMI\nCDS19M006\n\n\n2021\nArthi S.\nAnalysis and Design of Ultra Wide Band Receive Antenna to Mitigate IEMI\nCDS19M003\n\n\n2021\nSivaraj K. R.\nPower Allocation of Non Orthogonal Multiple Access\nCDS19M012\n\n\n2020\nGowri M.\nScheduling for Minimum Power Expenditure in Wireless Systems with Reconfiguration Delay Best Project of the year\nCDS18M003\n\n\n2020\nAbhay Vardhan M.\nRandom Access for M2M Communications\nESD15I015\n\n\n2020\nAbinaya S.\nControl and Signal Processing for Time-stretched Photonic Analog to Digital Converters\nESD15I003\n\n\n2020\nPranav Kumar S.\nPower Allocation Strategies for Non-Orthogonal Multiple Access\nESD15I010\n\n\n2019\nShweta Kumari\nDistributed Detection in Cognitive Radio Networks Best Project of the year\nCDS17M007\n\n\n2019\nSowmya K. M.\nPacket Scheduling for Wireless Mesh Networks Best Project of the year\nCDS17M004\n\n\n2019\nJevasankari K. S.\nPacket Scheduling in Wireless Networks\nESD14I014\n\n\n2019\nP. Monika Lasya Priya\nScheduling of Packets with Deadlines in Wireless Networks\nESD14I018\n\n\n2019\nSulthana Shams\nAlgorithms for Channel Sensing and Access in Cognitive Radio Networks Best Project of the year\nESD14I013\n\n\n2018\nKrishna Anilkumar\nTestbed Implementation for Cognitive Radio Best Project of the year\nCDS16M004\n\n\n2018\nSundari K.\nDesign and Development of an Internet of Things Based Urban Water Management System\nCDS16M003\n\n\n2017\nDivya B.\nMaximal Influence Spread in Social Networks\nCDS15M001\n\n\n2017\nGowshika R.\nEnergy Efficient MAC Protocol for Cognitive Radio Networks Best Project of the year\nEDS15M004\n\n\n2016\nRajamnanuri Venakta Sravya\nTestbed for Cognitive Radio\nCDS14M006\n\n\n2016\nShantanu Barai\nCollaborative Target Tracking by Mobile Sensor Nodes\nCDS14M009\n\n\n2016\nSubhrajit Barick\nQueue length based Distributed Scheduling in Wireless Network\nCDS14M013\n\n\n2016\nUmmadivarapu Manikanta\nHuman Emotion Detection from Sequence of Face Images\nEDS14M014\n\n\n2016\nVidyalaxmi Dani\nLearning based MAC Protocols for Cognitive Radio Networks\nCDS14M014\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "students.html#btech",
+    "href": "students.html#btech",
+    "title": "Students",
+    "section": "BTech",
+    "text": "BTech\n\n\n\n\nYear\nStudent\nTitle\nRoll no.\n\n\n\n\n2022\nBhanu Teja S.\nAI for DNA Analysis to Predict Genetic Diseases\nEDM18B049\n\n\n2022\nNelluri Ujwal Krishna\nRumour Spreading in Social Networks\nEDM18B059\n\n\n2022\nRavi Raj Kumar Puli\nRumour Spreading in Social Networks\nEDM18B043\n\n\n2021\nDheeraj M.\nStatistical Analysis of NIRF\nEDM17B023\n\n\n2020\nDevarapalli Bhargav\nOMR Sheet Evaluation using Image Processing\nEDM16B006\n\n\n2018\nAparnaa R.\nOptimized Wireless Transmission Modelling and Scheduling\nEDM14B003\n\n\n2018\nGeetha Sri K.\nOptimum Resource Allocation in Cloud Computing\nEDM14B023\n\n\n2018\nSai Nikhil D.\nSpeed Detection of a Moving Object from a Recorded Video\nEDM14B011\n\n\n2018\nSrihitha B.\nOptimum Resource Allocation in Cloud Computing\nEDM14B006\n\n\n2018\nUdaya Bhanu G.\nDesign of a Simulator for Transportation Networks\nEDM14B015\n\n\n2017\nDhayalan\nPreventing Ransomware attacks using Mini-filter driver as Tripwire\nCOE13B006\n\n\n2017\nPoojitha M.\nCitation Network Analysis\nEDM13B017\n\n\n2017\nPreetika M.\nOptimum Sensing in a Cognitive Radio Network\nEDM13B024\n\n\n2017\nRavali D.\nScheduling for Energy Efficient Communication\nEDM13B006\n\n\n2016\nAaquila Arul Arzela\nSequential Algorithms for Sensing in Cognitive Radio Networks\nEDM12B001\n\n\n2016\nPravallika A.\nLow Noise Amplifier with SiGe HBT\nEDM12B004\n\n\n2016\nSravana Chandra K.\nA Framework for Recommender Systems\nEDM12B014\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "students.html#where-they-went-next",
+    "href": "students.html#where-they-went-next",
+    "title": "Students",
+    "section": "Where they went next",
+    "text": "Where they went next\n\nAfter a master’s or dual degree\n\nAbinaya S. (2015–2020), PhD at ASU, Arizona\nSulthana Shams (2014–2019), PhD at TCD, Dublin\nKrishna Anilkumar (2016–2018), PhD at IIT Hyderabad\nSundari K. (2016–2018), PhD at NIT Surathkal\nDivya B. (2015–2017), PhD at IIT Madras\nRajamnanuri Venakta Sravya (2014–2016), BITS Hyderabad\nVidyalaxmi Dani (2014–2016), PhD at IIT Madras\n\n\n\nAfter a BTech\n\nAparnaa R. (2014–2018), MS at Georgia Tech\nAaquila Arul Arzela (2012–2016), MS at ASU\nDhayalan B. (2013–2017), MS at the University of Amsterdam\nPreetika M. (2013–2017), IIM Bangalore\nSravana Chandra K. (2012–2016), MS at Ashoka University"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "B.Tech 6th semester, January to May 2027. 42 lectures and 12 tutorials, from baseband pulses and signal space to optimum receivers and error performance over AWGN channels.\nCourse page Tutorials and simulations"
+  },
+  {
+    "objectID": "teaching.html#current-course",
+    "href": "teaching.html#current-course",
+    "title": "Teaching",
+    "section": "",
+    "text": "B.Tech 6th semester, January to May 2027. 42 lectures and 12 tutorials, from baseband pulses and signal space to optimum receivers and error performance over AWGN channels.\nCourse page Tutorials and simulations"
+  },
+  {
+    "objectID": "teaching.html#courses-taught-at-iiitdm-kancheepuram",
+    "href": "teaching.html#courses-taught-at-iiitdm-kancheepuram",
+    "title": "Teaching",
+    "section": "Courses taught at IIITDM Kancheepuram",
+    "text": "Courses taught at IIITDM Kancheepuram\n\n\nAdvanced Communication Networks\nAdvanced Digital Communications and Coding\nApplied Digital Signal Processing\nCommunication Networks\nData Networks\nDigital Communication\nDigital Signal Processing\nGame Theory\nInformation Theory and Coding\nMarkov Processes and Renewal Theory\nModeling and Simulation\nMultiuser Information Theory\nPrinciples of Communication Systems\nRandom Processes\nWireless Communications"
+  }
+]

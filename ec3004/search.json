@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "labs.html",
+    "href": "labs.html",
+    "title": "Tutorials & Simulations",
+    "section": "",
+    "text": "This page hosts tutorial problem sets and simulation exercises for EC3004: Digital Communication."
+  },
+  {
+    "objectID": "labs.html#simulation-exercises",
+    "href": "labs.html#simulation-exercises",
+    "title": "Tutorials & Simulations",
+    "section": "Simulation Exercises",
+    "text": "Simulation Exercises\n\n1. BPSK & QPSK Bit Error Rate (BER) over AWGN\nCompare the simulated BER against the theoretical curve:\n\\[P_b = Q\\!\\left(\\sqrt{\\frac{2E_b}{N_0}}\\right) = \\frac{1}{2}\\operatorname{erfc}\\!\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)\\]\nimport numpy as np\nfrom scipy.special import erfc\n\n# Example parameter setup\neb_n0_db = np.arange(0, 11, 1)\neb_n0 = 10 ** (eb_n0_db / 10)\nber_theory = 0.5 * erfc(np.sqrt(eb_n0))\n(Replace with executable {python} code blocks once Jupyter/Python is linked to Quarto.)"
+  }
+]
