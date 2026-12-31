@@ -421,6 +421,34 @@ window.Quarto = {
 
 
 
+<!-- PhD announcement: starts here. To remove it, delete up to "ends here". Edit the text in EVERY ad-item line. -->
+<style>
+.ad{padding:0!important;background:#c93f12;color:#fff;display:flex;align-items:center;font-size:1.05rem;line-height:1.4}
+.ad-win{flex:1;overflow:hidden;min-width:0}
+.ad-track{display:flex;width:max-content;animation:ad-roll 48s linear infinite}
+.ad-item{flex:none;padding:.6rem 4.5rem .6rem 0;white-space:nowrap}
+.ad a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.ad a:focus-visible,.ad button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.ad button{flex:none;min-width:5.2rem;min-height:44px;align-self:stretch;background:#a5320c;color:#fff;border:0;font:inherit;font-size:.9rem;font-weight:600}
+.ad:hover .ad-track,.ad:focus-within .ad-track,.ad.stop .ad-track{animation-play-state:paused}
+@keyframes ad-roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ad-track{width:auto;justify-content:center}.ad-item{white-space:normal;padding:.6rem 28px;flex:0 1 auto}.ad-item[aria-hidden],.ad button{display:none}}
+@media print{.ad button,.ad-item[aria-hidden]{display:none}}
+</style>
+<div class="ad" role="region" aria-label="Announcement">
+<div class="ad-win"><div class="ad-track">
+<span class="ad-item"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position">kpk@iiitdm.ac.in</a></span>
+<span class="ad-item" aria-hidden="true"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position" tabindex="-1">kpk@iiitdm.ac.in</a></span>
+<span class="ad-item" aria-hidden="true"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position" tabindex="-1">kpk@iiitdm.ac.in</a></span>
+<span class="ad-item" aria-hidden="true"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position" tabindex="-1">kpk@iiitdm.ac.in</a></span>
+<span class="ad-item" aria-hidden="true"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position" tabindex="-1">kpk@iiitdm.ac.in</a></span>
+<span class="ad-item" aria-hidden="true"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position" tabindex="-1">kpk@iiitdm.ac.in</a></span>
+<span class="ad-item" aria-hidden="true"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position" tabindex="-1">kpk@iiitdm.ac.in</a></span>
+<span class="ad-item" aria-hidden="true"><b>3 PhD positions available.</b> Please contact me by email: <a href="mailto:kpk@iiitdm.ac.in?subject=PhD%20position" tabindex="-1">kpk@iiitdm.ac.in</a></span>
+</div></div>
+<button type="button" onclick="this.textContent=this.parentNode.classList.toggle('stop')?'Play':'Pause';this.blur()">Pause</button>
+</div>
+<!-- PhD announcement: ends here -->
 <header class="hero">
 <div class="hero-in">
 <div class="hero-txt">
